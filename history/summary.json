@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/baltic-ireland.ie.ico",
     "slug": "baltic-ireland-ie-no-irijas",
     "status": "up",
-    "uptime": "98.92%",
+    "uptime": "98.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.92%",
-    "uptimeYear": "98.92%",
-    "time": 590,
-    "timeDay": 885,
-    "timeWeek": 634,
-    "timeMonth": 590,
-    "timeYear": 590,
+    "uptimeMonth": "98.97%",
+    "uptimeYear": "98.97%",
+    "time": 587,
+    "timeDay": 483,
+    "timeWeek": 628,
+    "timeMonth": 587,
+    "timeYear": 587,
     "dailyMinutesDown": {
       "2026-11-18": 324
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 629,
-    "timeDay": 610,
-    "timeWeek": 644,
-    "timeMonth": 629,
-    "timeYear": 629,
+    "time": 627,
+    "timeDay": 559,
+    "timeWeek": 627,
+    "timeMonth": 627,
+    "timeYear": 627,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1140,
-    "timeDay": 834,
-    "timeWeek": 1079,
-    "timeMonth": 1140,
-    "timeYear": 1140,
+    "time": 1141,
+    "timeDay": 1197,
+    "timeWeek": 1130,
+    "timeMonth": 1141,
+    "timeYear": 1141,
     "dailyMinutesDown": {}
   }
 ]
